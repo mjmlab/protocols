@@ -7,6 +7,7 @@
 	- [LB](#lb)
 	- [BHI](#bhi)
 	- [TBS](#tbs)
+	- [YPD (for yeast)](#ypd-for-yeast)
 - [Minimal Media](#minimal-media)
 	- [Tris minimal medium](#tris-minimal-medium)
 - [General media recipes](#general-media-recipes)
@@ -109,6 +110,21 @@ Additional detail on [making media](media.md#making-media) is listed below.
 |            50 ml | [Tris (1 M, pH 7.5)](buffers.md#tris-1-m-ph-75) |
 | to 1000 ml total | with dI H<sub>2</sub>O                          |
 
+
+### YPD (for yeast)
+
+[`Yeast extract Peptone Dextrose`](https://barricklab.org/twiki/bin/view/Lab/ProtocolsMediaRecipes#YPD%20Medium) (adapted from [Cold Spring Harbor Protocols](http://cshprotocols.cshlp.org/content/2010/9/pdb.rec12315.full))
+
+|          Amount | Reagent                         |
+|----------------:|:--------------------------------|
+|            20 g | Peptone                         |
+|            10 g | Yeast extract                   |
+| to 950 ml total | with dI H<sub>2</sub>O          |
+|           50 ml | 40% (w/v) glucose [see note]    |
+
+Dissolve the peptone and yeast extract in ~900 ml dI H<sub>2</sub>O, bring to 950 ml, and autoclave. After autoclaving, add the 50 ml of glucose for 1 L total.
+
+*Note: Autoclave the 40% glucose separately (e.g. 200 g glucose to 500 ml with dI H<sub>2</sub>O) and add it only after both have been autoclaved. Glucose autoclaved with the medium will caramelize and ruin it.*
 
 
 ## Minimal Media
